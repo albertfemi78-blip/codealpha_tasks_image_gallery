@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Image Gallery</title>
+
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Image Gallery</h1>
+        <p>Explore my collection of beautiful images</p>
+    </header>
+
+    <main class="gallery">
+
+        
+        <div class="main-image-container">
+
+            <button class="nav-btn prev" id="prevBtn">
+                <img src="./image/keyboard_arrow_left_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png" alt="">
+            </button>
+
+            <img 
+                src="./image/Post (1).png" 
+                alt="Gallery Image"
+                id="mainImage"
+            >
+
+            <button class="nav-btn next" id="nextBtn">
+                <img src="./image/chevron_right_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png" alt="">
+            </button>
+
+        </div>
+
+        
+        <div class="image-info">
+            <h2 id="imageTitle">Beautiful Image</h2>
+            <p id="imageCounter">1 / 5</p>
+        </div>
+
+       
+        <div class="thumbnails">
+
+            <img 
+                src="./image/Post (1).png"
+                class="thumbnail active"
+                data-index="0"
+                alt="Thumbnail 1"
+            >
+
+            <img 
+                src="./image/Post (2).png"
+                class="thumbnail"
+                data-index="1"
+                alt="Thumbnail 2"
+            >
+
+            <img 
+                src="./image/Post (3).png"
+                class="thumbnail"
+                data-index="2"
+                alt="Thumbnail 3"
+            >
+
+            <img 
+                src="./image/Post (4).png"
+                class="thumbnail"
+                data-index="3"
+                alt="Thumbnail 4"
+            >
+
+            <img 
+                src="./image/Post.png"
+                class="thumbnail"
+                data-index="4"
+                alt="Thumbnail 5"
+            >
+
+        </div>
+
+    </main>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
